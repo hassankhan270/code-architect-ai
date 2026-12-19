@@ -1,0 +1,17 @@
+{
+  "name": "code-architect-ai",
+  "owner": {
+    "name": "Hassan Khan",
+    "url": "https://github.com/hassankhan270"
+  },
+  "metadata": {
+    "description": "CodeArchitect AI: understand, analyze, refactor and optimize your codebase."
+  },
+  "plugins": [
+    {
+      "name": "code-architect",
+      "source": "./",
+      "description": "Evidence-based architecture analysis, dependency audits, and approval-gated cleanup and refactoring."
+    }
+  ]
+}
