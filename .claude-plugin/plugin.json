@@ -1,0 +1,26 @@
+{
+  "name": "code-architect",
+  "displayName": "CodeArchitect AI",
+  "version": "0.1.0",
+  "description": "Understand, Analyze, Refactor & Optimize Your Codebase. Evidence-based architecture analysis, dependency audits, and approval-gated cleanup and refactoring for the project open in Claude Code.",
+  "author": {
+    "name": "Hassan Khan",
+    "url": "https://github.com/hassankhan270"
+  },
+  "homepage": "https://github.com/hassankhan270/code-architect-ai",
+  "repository": "https://github.com/hassankhan270/code-architect-ai",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "code-analysis",
+    "refactoring",
+    "dead-code",
+    "dependency-audit",
+    "code-review",
+    "react",
+    "nextjs",
+    "nestjs",
+    "express",
+    "fastapi"
+  ]
+}
